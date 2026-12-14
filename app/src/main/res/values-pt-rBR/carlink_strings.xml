@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CarLink</string>
+    <string name="notification_channel_launch">Abrir CarLink</string>
+    <string name="notification_phone_ready">%1$s está por perto. Toque para conectar.</string>
+    <string name="notification_open">Toque para abrir o CarLink.</string>
+    <string name="carlink_notification_channel_android_auto">Conexão do Android Auto</string>
+    <string name="carlink_back">Voltar</string>
+    <string name="carlink_engine_carplay">CarPlay</string>
+    <string name="carlink_engine_android_auto">Android Auto</string>
+    <string name="carlink_transport_usb">USB</string>
+    <string name="carlink_transport_wireless">Sem fio</string>
+    <string name="carlink_transport_cable">Cabo</string>
+    <string name="carlink_transport_usb_cable">Cabo USB</string>
+    <string name="carlink_transport_plugged_in">Conectado (USB)</string>
+    <string name="carlink_transport_with_path">%1$s · %2$s</string>
+    <string name="carlink_state_on">Ativado</string>
+    <string name="carlink_state_off">Desativado</string>
+    <string name="carlink_state_selected">Selecionado</string>
+</resources>
