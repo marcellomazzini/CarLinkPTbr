@@ -12,7 +12,7 @@
     <string name="carlink_transport_wireless">Sem fio</string>
     <string name="carlink_transport_cable">Cabo</string>
     <string name="carlink_transport_usb_cable">Cabo USB</string>
-    <string name="carlink_transport_plugged_in">Conectado (USB)</string>
+    <string name="carlink_transport_plugged_in">Conectado por USB</string>
     <string name="carlink_transport_with_path">%1$s · %2$s</string>
     <string name="carlink_state_on">Ativado</string>
     <string name="carlink_state_off">Desativado</string>
