@@ -145,10 +145,9 @@ android {
         buildConfig = true
     }
 
-    // CarLink ships in English only, including the engines' own screens (they carry 20
-    // translations). Remove this filter and extend xml/locales_config.xml to bring them back.
+    // Keep English and Brazilian Portuguese resources in the APK.
     androidResources {
-        localeFilters += listOf("en")
+        localeFilters += listOf("en", "pt-rBR")
         // Engine assets only the engines' own screens load, which CarLink never opens:
         // DiPlayActivity's test tone and backup pages, DiAuto's map picker (MapPickerFragment).
         // Matched by name; the files stay in vendor/.
