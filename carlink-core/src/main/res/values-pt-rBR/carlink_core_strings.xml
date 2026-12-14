@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="carlink_core_usb_always_hint">Marque a opção \'Sempre\' para o CarLink na janela USB. Assim, o iPhone se conectará sem perguntar novamente.</string>
+    <string name="carlink_core_ipad_no_carplay">iPads e iPods não são compatíveis com CarPlay. Conecte um iPhone.</string>
+    <string name="carlink_core_wifi_direct_restarted">Esta central reiniciou durante o uso do Wi-Fi Direct. Se isso continuar acontecendo, use o ponto de acesso do carro.</string>
+</resources>
