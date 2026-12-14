@@ -255,7 +255,7 @@
     <string name="left_hand_drive">Direção à esquerda</string>
     <string name="linux_device_path_for_example_dev_i2c_1">Caminho de dispositivo Linux, por exemplo /dev/i2c-1.</string>
     <string name="loading_image">Carregando imagem</string>
-    <string name="local_offline">Local offline</string>
+    <string name="local_offline">Local, sem conexão</string>
     <string name="localonlyhotspot">LocalOnlyHotspot</string>
     <string name="location">Localização</string>
     <string name="longest_height">Maior altura</string>
@@ -729,7 +729,7 @@
     <string name="wheel_joystick_on">Joystick ligado</string>
     <string name="wheel_joystick_off">Joystick desligado</string>
     <string name="wheel_joystick_hint">O roller de volume ou ⏮ ⏭ movem · ⏯ seleciona · a tecla personalizada volta · a tecla de mídia encerra</string>
-    <string name="wheel_key_role_joystick">joystick</string>
+    <string name="wheel_key_role_joystick">controle tipo joystick</string>
     <string name="wheel_key_role_previous">item anterior</string>
     <string name="wheel_key_role_next">próximo item</string>
     <string name="wheel_key_role_select">selecionar</string>
