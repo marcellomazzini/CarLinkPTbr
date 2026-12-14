@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="carlink_switcher_bubble">Controles do CarLink</string>
+<string name="carlink_switcher_switch_body">%1$s será interrompido. %2$s será iniciado em %3$s.</string>
+<string name="carlink_switcher_disconnect_title">Desconectar %1$s?</string>
+<string name="carlink_switcher_disconnect_body">A navegação e a música serão interrompidas. A conexão automática ficará pausada por 10 minutos.</string>
+<plurals name="carlink_switcher_phones"><item quantity="one">%d celular</item><item quantity="other">%d celulares</item></plurals>
+<string name="carlink_switcher_picture_size">Tamanho da imagem</string>
+<string name="carlink_switcher_stereo_apps">Aplicativos da central</string>
+<string name="carlink_switcher_stereo_apps_value">Inicializador</string>
+<string name="carlink_switcher_open">Abrir</string>
+<string name="carlink_switcher_open_carlink">Abrir CarLink</string>
+<string name="carlink_switcher_reconnecting">Reconectando</string>
+<string name="carlink_switcher_step_of">Etapa %1$d de %2$d</string>
+<string name="carlink_switcher_picture_stopped">A imagem parou</string>
+<string name="carlink_switcher_smaller">Diminuir</string>
+<string name="carlink_switcher_larger">Aumentar</string>
+<string name="carlink_switcher_size_hint">Altera o tamanho da imagem agora. O celular exibirá o %1$s maior ou menor.</string>
+<string name="carlink_switcher_size_pending">Salvo. Este tamanho precisa de uma nova conexão. A imagem manterá o tamanho atual até lá.</string>
+<string name="carlink_switcher_size_reconnect">Reconectar com o novo tamanho</string>
+<string name="carlink_switcher_size_upright">Na posição vertical, o Android Auto limita o tamanho a %1$s</string>
+<string name="carlink_switcher_size_percent">%1$d%%</string>
+<string name="carlink_switcher_back">Voltar</string>
+<string name="carlink_switcher_plugged_in">Celular conectado por cabo</string>
+<string name="carlink_switcher_prompt_body">%1$s · %2$s. %3$s será interrompido.</string>
+<string name="carlink_switcher_not_now">Agora não</string>
+<string name="carlink_switcher_phone_fallback">o novo celular</string>
+<string name="carlink_switcher_dimmer">Dimmer</string>
+<string name="carlink_switcher_dimmer_off">Desativado</string>
+</resources>
